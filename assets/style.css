@@ -300,6 +300,95 @@ img.logo {
 
 body.menu-open { overflow: hidden; }
 
+/* Contact form */
+.contact-intro {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.contact-form {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  text-align: left;
+}
+
+.contact-form .field {
+  display: block;
+  margin-bottom: 2.2rem;
+}
+
+.contact-form .field > span {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.contact-form .opt { font-weight: 400; }
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0.5rem 0;
+  border: 0;
+  border-bottom: 1px solid #000;
+  border-radius: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: max(16px, 1.55rem);
+  color: #000;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.contact-form textarea {
+  border: 1px solid #000;
+  padding: 0.6rem;
+  resize: vertical;
+  min-height: 9rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus { border-color: var(--active); }
+
+.contact-form .hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.form-note {
+  font-size: 1.2rem;
+  margin: 0 0 1.8rem;
+}
+
+.form-submit {
+  display: block;
+  margin: 0 auto;
+  padding: 0.7rem 3.2rem;
+  border: 1px solid #000;
+  border-radius: 0;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+}
+
+.form-submit:hover { background: var(--active); border-color: var(--active); }
+.form-submit:disabled { opacity: 0.5; cursor: default; }
+
+.form-status {
+  min-height: 1.6em;
+  margin: 1.4rem 0 0;
+  text-align: center;
+}
+
+.form-status[data-state="ok"] { color: var(--active); }
+.form-status[data-state="error"] { color: #b00020; }
+
 @media (max-aspect-ratio: 4/5), (min-aspect-ratio: 2/3) and (max-height: 500px) {
   .nav-desktop { display: none; }
   .nav-mobile {
